@@ -1,6 +1,5 @@
 import BgImg from "../assets/GetStartedBg.png";
 import { Button } from "./ui/button";
-import { MoveUpRight } from "lucide-react"; // Arrow icon ke liye
 import ArrowImg from "../assets/ArrowImg.png";
 const GetStarted = () => {
   return (
@@ -24,7 +23,6 @@ const GetStarted = () => {
 
           {/* Yellow Icon Circle */}
           <div className="bg-[#FFC700] rounded-full w-[48px] h-[48px] flex items-center justify-center">
-            {/* <MoveUpRight size={24} className="text-black" strokeWidth={2.5} /> */}
             <img src={ArrowImg} alt="" />
           </div>
         </Button>
