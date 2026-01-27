@@ -9,7 +9,7 @@ import Circle from "../assets/Circle.png";
 const Home = () => {
   return (
     <div
-      className="relative min-h-screen bg-cover bg-center mx-4 mt-2 rounded-[30px] overflow-hidden"
+      className="relative h-auto bg-cover bg-center mx-4 mt-2 rounded-[30px] overflow-hidden"
       style={{ backgroundImage: `url(${bgImage})` }}
     >
       <Header />
@@ -18,7 +18,7 @@ const Home = () => {
         <div className="flex flex-col md:flex-row items-start md:items-end">
           <h1
             className="text-[383px]   font-extrabold font-archivo  leading-none tracking-[-0.05em]  bg-linear-to-b
-           from-white to-[#999999] bg-clip-text text-transparent"
+           from-white to-[#999999] bg-clip-text text-transparent w-117.25 overflow-hidden"
           >
             All
           </h1>
@@ -40,7 +40,7 @@ const Home = () => {
       </div>
       {/* IN ONE */}
       <h1
-        className="text-[383px]  tracking-[-41.33px] relative font-archivo whitespace-nowrap font-extrabold
+        className="text-[383px]   tracking-[-41.33px] relative -top-28 font-archivo whitespace-nowrap font-extrabold
          pl-78.75 pr-18  leading-none  bg-linear-to-b from-white
        to-[#999999] bg-clip-text text-transparent"
       >
@@ -50,7 +50,7 @@ const Home = () => {
       {/* Frame */}
 
       <div
-        className=" rounded-[30px] bg-white/5 backdrop-blur-xl border
+        className=" rounded-[30px] relative  bg-white/5 backdrop-blur-xl border
        border-white/10 "
       >
         <div className="flex gap-6 justify-center items-center flex-wrap max-w-334.25  mx-auto py-7.25">

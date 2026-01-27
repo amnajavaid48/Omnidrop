@@ -45,7 +45,7 @@ const DropSHipper = () => {
     },
   ];
   return (
-    <div className="mx-3.5  my-32.5">
+    <div className="mx-3.5 my-32.5">
       {/* Title */}
       <div className="px-14.5 flex justify-center  items-center">
         <h1 className=" text-[64px] text-center w-223 font-chillax font-normal leading-15.75 tracking-[-2.5%]">
@@ -53,17 +53,16 @@ const DropSHipper = () => {
         </h1>
       </div>
       {/* Card */}
-      <div className="max-w-225 pb-3.25 mx-auto mt-20 flex flex-wrap justify-center gap-15">
+      <div className="max-w-225 h-145.5 pb-3.25 mx-auto mt-20 flex flex-wrap justify-center gap-15">
         {cardData.map((item, index) => (
           <Card
             key={index}
             className="rounded-4xl border-r-[#FFACFF] border-b-[#FFACFF] border-l-[#FFACFF] w-105 h-145.5 py-0 overflow-hidden"
           >
             {/* Top Image */}
-            <div className="flex justify-center items-center">
+            <div className="flex justify-center w-105 items-center">
               <img src={item.topImg} alt="" className={item.topImgClass} />
             </div>
-
             {/* Bottom Image + Text */}
             <div className="relative">
               <div

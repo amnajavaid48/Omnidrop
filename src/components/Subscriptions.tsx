@@ -56,7 +56,7 @@ const Subscriptions = () => {
               )}
 
               <Card
-                className={`w-105 min-h-109.25 flex flex-col gap-8 rounded-[40px] p-8 ${item.cardClass}`}
+                className={`w-105 min-h-109.25 flex flex-col gap-8 rounded-[40px] px-4 ${item.cardClass}`}
               >
                 <div>
                   <h1 className="text-[26px] font-bold text-[#18181B]">
