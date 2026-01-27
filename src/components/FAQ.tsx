@@ -58,27 +58,27 @@ const FAQ = () => {
   return (
     <div className="mx-3.5">
       <div className="max-w-[1292] mx-auto px-15 ">
-        <div className="flex w-[77px] height-[28px] justify-center rounded-[57px] bg-[#F4F4F4] items-center gap-2.5">
+        <div className="flex w-19.25 height-[28px] justify-center rounded-[57px] bg-[#F4F4F4] items-center gap-2.5">
           <h1 className="text-[#242424] text-[16px] font-medium leading-6">
             FAQ
           </h1>
           <span className="bg-[#242424] w-1.5 h-1.5 rounded-full inline-block"></span>
         </div>
         {/* Text */}
-        <h1 className="text-[68px] mt-[16px] leading-[75px] font-normal w-[581.4px] h-[150px] font-chillax">
+        <h1 className="text-[68px] mt-4 leading-18.75 font-normal w-[581.4px] h-37.5 font-chillax">
           Everything you <br /> need to know{" "}
         </h1>
         {/* Cards */}
-        <div className="space-y-[32px] mt-[30px]">
+        <div className="space-y-8 mt-7.5">
           {data.map((item) => (
-            <div className="bg-[#F4F4F4] rounded-[16px] px-[26.73px] pt-[24px] pb-[25px]">
+            <div className="bg-[#F4F4F4] rounded-3xl px-[26.73px] pt-6 pb-6.25">
               <div className="flex justify-between">
-                <h1 className="font-medium text-[24px] leading-[32px] text-[#242424]">
+                <h1 className="font-medium text-[24px] leading-8 text-[#242424]">
                   {item.title}
                 </h1>
                 <img src={item.arrowImg} alt="" />
               </div>
-              <p className="text-[16px] leading-[24px] text-[#242424] font-normal font-chillax pt-[16px]">
+              <p className="text-[16px] leading-6 text-[#242424] font-normal font-chillax pt-4">
                 {item.desc}
               </p>
             </div>
